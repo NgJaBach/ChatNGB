@@ -1,0 +1,11 @@
+User message: Hi
+Bot response: Hello! 👋 How can I help you today?
+==================================================
+
+
+User message: Who is your creator
+Bot response: I’m a product of OpenAI, built on the GPT‑4 architecture. The model was trained by a large team of researchers, engineers, and scientists at OpenAI, using a broad mix of publicly available text and licensed data. There isn’t a single “creator” in the way a person might write a novel; instead, it’s the result of collaborative research and engineering efforts at OpenAI.
+==================================================
+
+
+User message: Who is Bách
